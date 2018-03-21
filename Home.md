@@ -6,3 +6,4 @@ automatic-curtain will open curtains manually using the phone app or automatical
 * [System Overview](https://github.com/LaurenJA/automatic-curtain/wiki/System-Overview)
 * [Hardware Overview](https://github.com/LaurenJA/automatic-curtain/wiki/Hardware)
 * [Software Overview](https://github.com/LaurenJA/automatic-curtain/wiki/Software)
+* [User Interface Overview](https://github.com/LaurenJA/automatic-curtain/wiki/User-Interface)
