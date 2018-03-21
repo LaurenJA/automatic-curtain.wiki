@@ -28,7 +28,7 @@ The PCB files for the proximity sensor can be found in the hardware folder. This
 The proximity sensor used: APDS-9960 
 (Sparksfun also provides a breakout board for this chip) 
 
-The problem with this sensor is the slave address is fixed and therefore if more than one is to be used (which is not designed in the scope of this project currently) a switch should be use. A suggested I2C switch: PCA9543. 
+The problem with this sensor is the slave address is fixed and therefore if more than one is to be used (which is not designed in the scope of this project currently) a switch should be use. A suggested I2C switch: PCA9543 or a multiplier should be used (TODO). 
 
 The design of this board is based on the information and guidelines provided in the chips data sheet. 
 
