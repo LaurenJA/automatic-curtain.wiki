@@ -18,8 +18,9 @@ Then the Manual mode is as shown below:
 ![Manualmode](https://github.com/LaurenJA/automatic-curtain/blob/develop/image/Manualmode.jpg?raw=true)
 
 
+
 ## Workflow
-The homepage is shown at the first time that the user access this system, the two control mode (Auto and Manual) can be selected in this term. After that, the page will be transfered to the page of the currently mode, if the user access the home page again.
+The homepage is shown at the first time that the user access this system,the two control mode (Auto and Manual) can be selected in this term. After that, the page will be transfered to the page of the currently mode, if the user access the home page again.
 
 Each mode can be changed to each other by the link as it is shown in the picture above.
 
