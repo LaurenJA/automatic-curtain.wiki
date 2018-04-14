@@ -1,2 +1,2 @@
 The user interface is a web page. 
-TODO: Add more information
+The graph below shows the home page of the interface
