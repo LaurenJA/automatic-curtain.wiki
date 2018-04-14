@@ -7,15 +7,15 @@ The design of the interface includes three web pages basically. The homepage, th
 
 The graph below shows the home page of the interface:
 
-![home_page](https://github.com/LaurenJA/automatic-curtain/blob/develop/image/homepage.jpg)
+![home_page](https://github.com/LaurenJA/automatic-curtain/blob/develop/image/homepage.jpg?raw=true)
 
 The image below is the Auto mode:
 
-![Automode](https://github.com/LaurenJA/automatic-curtain/blob/develop/image/Automode.jpg)
+![Automode](https://github.com/LaurenJA/automatic-curtain/blob/develop/image/Automode.jpg?raw=true)
 
 Then the Manual mode is as shown below:
 
-![Manualmode](https://github.com/LaurenJA/automatic-curtain/blob/develop/image/Manualmode.jpg)
+![Manualmode](https://github.com/LaurenJA/automatic-curtain/blob/develop/image/Manualmode.jpg?raw=true)
 
 ##Workflow
 The homepage is shown at the first time that the user access this system,the two control mode (Auto and Manual) can be selected in this term. After that, the page will be transfered to the page of the currently mode, if the user access the home page again.
