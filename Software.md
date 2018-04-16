@@ -8,3 +8,5 @@ make
 ```
 ./server
 ```
+
+The proximity sensor test video is here[Proximity sensor](https://www.youtube.com/watch?v=Cixf-AEmVxM)
