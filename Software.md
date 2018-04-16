@@ -10,3 +10,4 @@ make
 ```
 
 The proximity sensor test video is here[Proximity sensor](https://www.youtube.com/watch?v=Cixf-AEmVxM)
+The light sensot test video is here[Light sensor OPT3001](https://www.youtube.com/watch?v=mEhcnu6SsQE)
