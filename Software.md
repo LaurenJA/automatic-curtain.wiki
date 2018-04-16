@@ -1,1 +1,1 @@
-TODO 
+The main program of this project is based on c++, you can find the code through this link:[Code](https://github.com/LaurenJA/automatic-curtain/tree/develop/code)
