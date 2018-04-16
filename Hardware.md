@@ -1,4 +1,8 @@
 ## Overview 
+A video can be found [here](https://www.youtube.com/watch?v=fy5k9e4pu6c). Showing how the pulley system would work with a set of curtains. 
+A 3V motor was used which is not powerful enough to move actual curtains, so a piece of paper was used to simulate them. 
+The video shows how the sensors stop the motor from in real-time. 
+
 The PCB layouts were designed in [Eagle](https://www.autodesk.com/products/eagle/overview) as the components used could be found in their extensive libraries, and is therefore more accessible for other users. 
 
 ## Motor Control: 
@@ -33,5 +37,8 @@ The problem with this sensor is the slave address is fixed and therefore if more
 The design of this board is based on the information and guidelines provided in the chips data sheet. 
 
 ## Light Sensor 
-**Future Work**
-Intended light sensor: OPT3001DNPT
+The PCB files for the light sensor can be found in the hardware folder. This was designed using eagle. 
+
+
+The light sensor: OPT3001DNPT
+The design of this board is based on the information and guidelines provided in the chips data sheet. 
