@@ -12,3 +12,5 @@ make
 The proximity sensor test video is here[Proximity sensor](https://www.youtube.com/watch?v=Cixf-AEmVxM)
 
 The light sensot test video is here[Light sensor OPT3001](https://www.youtube.com/watch?v=mEhcnu6SsQE)
+
+The motor test video is here, although this video only show this motor run in one way,the code can achieve forward and reverse at the same time.[motor test](https://www.youtube.com/watch?v=dMZYlgib1I4)
